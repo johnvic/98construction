@@ -13,13 +13,13 @@ const { scrollToHash } = useSmoothScroll()
       <div class="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
         <div class="max-w-sm">
           <img
-            src="/logo.png"
+            src="/logo-white.png"
             alt="98 Construction"
             class="h-12 w-auto object-contain"
             width="180"
             height="70"
           />
-          <p class="mt-4 text-xs uppercase tracking-[0.2em] text-brand-gray">
+          <p class="mt-4 text-xs uppercase tracking-[0.2em] text-brand-white/70">
             {{ company.tagline }}
           </p>
         </div>
@@ -29,7 +29,7 @@ const { scrollToHash } = useSmoothScroll()
             v-for="item in company.nav"
             :key="item.href"
             :href="item.href"
-            class="min-h-11 text-sm uppercase tracking-wider text-brand-gray transition hover:text-brand-orange"
+            class="min-h-11 text-sm font-semibold uppercase tracking-wider text-brand-white/85 transition hover:text-brand-orange"
             @click.prevent="scrollToHash(item.href)"
           >
             {{ item.label }}
@@ -37,8 +37,8 @@ const { scrollToHash } = useSmoothScroll()
         </nav>
       </div>
 
-      <div class="mt-10 border-t border-white/10 pt-6">
-        <p class="text-sm text-brand-gray">{{ company.copyright }}</p>
+      <div class="mt-10 border-t border-white/15 pt-6">
+        <p class="text-sm text-brand-white/65">{{ company.copyright }}</p>
       </div>
     </div>
   </footer>

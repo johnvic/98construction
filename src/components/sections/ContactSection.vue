@@ -73,7 +73,7 @@ const c = company.contact
           <Globe class="mt-0.5 size-5 shrink-0 text-brand-orange" />
           <div>
             <p class="text-xs uppercase tracking-wider text-brand-gray">Web</p>
-            <p class="mt-1 text-brand-white">98construction.ph</p>
+            <p class="mt-1 text-brand-white">{{ c.websiteLabel }}</p>
           </div>
         </a>
       </div>

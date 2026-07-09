@@ -1,7 +1,4 @@
-/**
- * Company profile — contact fields are realistic placeholders
- * pending confirmation from 98 Construction.
- */
+/** Company profile and site copy for 98 Construction. */
 export const company = {
   name: '98 Construction',
   tagline: 'Design & Engineering Services',
@@ -53,13 +50,13 @@ export const company = {
     label: 'Contact Us',
     headline: "Let's Build Something Solid",
     body: 'Ready to discuss your project? Reach us directly — no forms, no waiting.',
-    // Realistic placeholders — replace with verified details
-    phone: '+63 917 123 4598',
-    phoneHref: 'tel:+639171234598',
-    email: 'hello@98construction.ph',
-    emailHref: 'mailto:hello@98construction.ph',
-    address: 'Metro Manila, Philippines',
-    website: 'https://98construction.ph',
+    phone: '+63 9177 733 849',
+    phoneHref: 'tel:+639177733849',
+    email: 'richellcarreon1012@gmail.com',
+    emailHref: 'mailto:richellcarreon1012@gmail.com',
+    address: 'Purok 7 Santa Filomena, Alegria, Cebu 6030',
+    website: 'https://www.98construction.com',
+    websiteLabel: 'www.98construction.com',
     social: {
       facebook: 'https://facebook.com/98construction',
       instagram: 'https://instagram.com/98construction',

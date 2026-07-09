@@ -175,13 +175,14 @@ No horizontal overflow; mobile-first Tailwind.
 
 ---
 
-## 8. GitHub Pages deploy
+## 8. GitHub Pages deploy (Free plan dual-repo)
 
-- `vite.config.ts`: keep `base: '/'` (custom domain).
-- `public/CNAME`: placeholder `yourdomain.com` (README: replace + DNS A/ALIAS/CNAME).
-- `.github/workflows/deploy.yml`: on push to `main` → `npm ci` → `npm run build` → upload `dist` → `peaceiris/actions-gh-pages` or `actions/upload-pages-artifact` + `deploy-pages`.
-- SPA fallback: ensure `404.html` in `dist` equals `index.html` (postbuild copy script or workflow step).
-- README: dev, build, assets pipeline, deploy, DNS, editing `src/data/*`.
+- Private source: `johnvic/98construction` (this repo).
+- Public deploy-only: `johnvic/98construction-site` — static `dist/` only.
+- One command: `npm run deploy` → `scripts/deploy-site.mjs` (build + push).
+- Default `BASE_PATH=/98construction-site/` for `*.github.io/98construction-site/`; use `BASE_PATH=/` with custom domain.
+- SPA fallback: `dist/404.html` (postbuild copy).
+- Agent skill: `.cursor/skills/deploy-site`.
 
 ---
 

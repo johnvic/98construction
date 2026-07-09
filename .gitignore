@@ -10,5 +10,8 @@ dist/
 *.local
 
 .agents/
-.cursor/
+.cursor/*
+!.cursor/skills/
+.cursor/skills/*
+!.cursor/skills/deploy-site/
 skills-lock.json

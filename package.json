@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "extract-pdf": "node scripts/extract-pdf.mjs",
     "optimize-images": "node scripts/optimize-images.mjs",
-    "assets": "npm run extract-pdf && npm run optimize-images"
+    "assets": "npm run extract-pdf && npm run optimize-images",
+    "deploy": "node scripts/deploy-site.mjs"
   },
   "dependencies": {
     "@vueuse/core": "^12.8.2",

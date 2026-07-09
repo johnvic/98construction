@@ -12,3 +12,10 @@ if (!fs.existsSync(index)) {
 
 fs.copyFileSync(index, fallback)
 console.log('Copied dist/index.html → dist/404.html')
+
+// Keep PDF page sources out of dist (gitignored under public/, but Vite copies public/)
+const sourceDir = path.join(dist, 'images', 'source')
+if (fs.existsSync(sourceDir)) {
+  fs.rmSync(sourceDir, { recursive: true, force: true })
+  console.log('Removed dist/images/source')
+}

@@ -52,17 +52,27 @@ Update structured copy in:
 
 Contact, stats, and project metadata currently use **realistic placeholders** — replace with verified company details before launch.
 
-## GitHub Pages + custom domain
+## Deploy (Free plan: private source + public Pages)
 
-1. Push to `main` — `.github/workflows/deploy.yml` builds and deploys.
-2. In the repo: **Settings → Pages → Source: GitHub Actions**.
-3. Edit `public/CNAME` to your domain (currently `yourdomain.com`).
-4. DNS:
-   - Apex: `A` records to GitHub Pages IPs, or
-   - Subdomain: `CNAME` → `YOUR_USER.github.io`
-5. Wait for DNS + certificate provisioning.
+Source stays in this private repo. Hosting is the public deploy-only repo:
+[johnvic/98construction-site](https://github.com/johnvic/98construction-site).
 
-SPA history mode is supported via `dist/404.html` (same as `index.html`).
+```bash
+npm run deploy
+```
+
+One command: **build → push `dist/` to `98construction-site` → GitHub Pages**.
+
+| Command | When |
+|---------|------|
+| `npm run deploy` | Default — site at `https://johnvic.github.io/98construction-site/` |
+| `BASE_PATH=/ npm run deploy` | After you attach a custom domain (site at domain root) |
+
+**First time only** — in `98construction-site`: Settings → Pages → Deploy from branch **`main`** / **root**.
+
+Cursor skill: `.cursor/skills/deploy-site` (ask the agent to deploy / publish the site).
+
+SPA history mode uses `dist/404.html` (copy of `index.html`).
 
 ## Brand
 

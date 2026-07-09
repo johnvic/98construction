@@ -55,8 +55,6 @@ export const company = {
     email: 'richellcarreon1012@gmail.com',
     emailHref: 'mailto:richellcarreon1012@gmail.com',
     address: 'Purok 7 Santa Filomena, Alegria, Cebu 6030',
-    website: 'https://www.98construction.com',
-    websiteLabel: 'www.98construction.com',
     social: {
       facebook: 'https://facebook.com/98construction',
       instagram: 'https://instagram.com/98construction',

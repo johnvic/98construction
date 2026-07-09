@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { MapPin, Phone, Mail, Globe, Facebook, Instagram, Linkedin } from 'lucide-vue-next'
+import { MapPin, Phone, Mail, Facebook, Instagram, Linkedin } from 'lucide-vue-next'
 import { company } from '@/data/company'
 import SectionHeading from '@/components/shared/SectionHeading.vue'
 import { usePrefersReducedMotion } from '@/composables/usePrefersReducedMotion'
@@ -28,7 +28,7 @@ const c = company.contact
     >
       <SectionHeading :label="c.label" :headline="c.headline" :intro="c.body" />
 
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <a
           :href="`https://maps.google.com/?q=${encodeURIComponent(c.address)}`"
           target="_blank"
@@ -61,19 +61,6 @@ const c = company.contact
           <div>
             <p class="text-xs uppercase tracking-wider text-brand-gray">Email</p>
             <p class="mt-1 break-all text-brand-white">{{ c.email }}</p>
-          </div>
-        </a>
-
-        <a
-          :href="c.website"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="flex min-h-11 items-start gap-3 rounded-lg border border-white/10 bg-brand-black-elevated/80 p-5 transition hover:border-brand-orange/50"
-        >
-          <Globe class="mt-0.5 size-5 shrink-0 text-brand-orange" />
-          <div>
-            <p class="text-xs uppercase tracking-wider text-brand-gray">Web</p>
-            <p class="mt-1 text-brand-white">{{ c.websiteLabel }}</p>
           </div>
         </a>
       </div>

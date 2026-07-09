@@ -1,0 +1,14 @@
+.docs/
+*.pdf
+public/images/source/
+node_modules/
+dist/
+.DS_Store
+*.Zone.Identifier
+.env
+.env.*
+*.local
+
+.agents/
+.cursor/
+skills-lock.json

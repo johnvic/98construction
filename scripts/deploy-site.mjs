@@ -111,9 +111,11 @@ Deploy-only repository for GitHub Pages.
 npm run deploy
 \`\`\`
 
-Site URL (project Pages): https://johnvic.github.io/98construction-site/
+Site URL: https://98construction.com  
+(GitHub Pages fallback: https://johnvic.github.io/98construction-site/)
 
-Enable Pages: Settings → Pages → Deploy from branch \`${SITE_BRANCH}\` / root.
+Enable Pages: Settings → Pages → Deploy from branch \`${SITE_BRANCH}\` / root.  
+Custom domain: \`98construction.com\` (CNAME file in this repo).
 `,
 )
 
@@ -148,8 +150,10 @@ fs.rmSync(tmp, { recursive: true, force: true })
 console.log(`
 ✓ Deployed.
 
-  Preview: https://johnvic.github.io/98construction-site/
+  Site:    https://98construction.com
+  Fallback: https://johnvic.github.io/98construction-site/
   Repo:    https://github.com/johnvic/98construction-site
 
-  First time? In the public repo: Settings → Pages → Branch: ${SITE_BRANCH} / (root)
+  Pages: Settings → Pages → Branch: ${SITE_BRANCH} / (root)
+  Custom domain: 98construction.com (DNS + Pages custom domain)
 `)

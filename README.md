@@ -65,10 +65,23 @@ One command: **build → push `dist/` to `98construction-site` → GitHub Pages*
 
 | Command | When |
 |---------|------|
-| `npm run deploy` | Default — site at `https://johnvic.github.io/98construction-site/` |
-| `BASE_PATH=/ npm run deploy` | After you attach a custom domain (site at domain root) |
+| `npm run deploy` | Build with `base: '/'` and publish to Pages |
 
-**First time only** — in `98construction-site`: Settings → Pages → Deploy from branch **`main`** / **root**.
+**Custom domain:** `98construction.com` (see `public/CNAME`).
+
+**First time only** — in `98construction-site`:
+1. Settings → Pages → Deploy from branch **`main`** / **root**
+2. Custom domain: **`98construction.com`** (enable HTTPS)
+
+**DNS** (at your domain registrar):
+
+| Type | Name | Value |
+|------|------|-------|
+| `A` | `@` | `185.199.108.153` |
+| `A` | `@` | `185.199.109.153` |
+| `A` | `@` | `185.199.110.153` |
+| `A` | `@` | `185.199.111.153` |
+| `CNAME` | `www` | `johnvic.github.io` |
 
 Cursor skill: `.cursor/skills/deploy-site` (ask the agent to deploy / publish the site).
 

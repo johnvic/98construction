@@ -4,8 +4,7 @@
  *
  * Usage:
  *   npm run deploy
- *   BASE_PATH=/ npm run deploy          # custom domain (site at domain root)
- *   BASE_PATH=/98construction-site/ npm run deploy  # default github.io project URL
+ *   npm run deploy
  */
 import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
@@ -19,8 +18,7 @@ const distDir = path.join(root, 'dist')
 
 const SITE_REPO = process.env.SITE_REPO ?? 'git@github.com:johnvic/98construction-site.git'
 const SITE_BRANCH = process.env.SITE_BRANCH ?? 'main'
-/** Project Pages path on Free plan; set BASE_PATH=/ when using a custom domain at apex. */
-const BASE_PATH = process.env.BASE_PATH ?? '/98construction-site/'
+const BASE_PATH = process.env.BASE_PATH ?? '/'
 
 function run(cmd, args, opts = {}) {
   const result = spawnSync(cmd, args, {
@@ -154,5 +152,4 @@ console.log(`
   Repo:    https://github.com/johnvic/98construction-site
 
   First time? In the public repo: Settings → Pages → Branch: ${SITE_BRANCH} / (root)
-  Custom domain later? Rebuild with: BASE_PATH=/ npm run deploy
 `)

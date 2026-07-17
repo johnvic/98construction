@@ -5,8 +5,7 @@ import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
   plugins: [vue(), tailwindcss()],
-  // Local/custom-domain: /. Project Pages (Free): /98construction-site/
-  base: process.env.BASE_PATH || '/',
+  base: '/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

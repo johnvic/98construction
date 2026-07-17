@@ -37,9 +37,9 @@ Never edit HTML/assets in `98construction-site` by hand.
 
 ## Base path
 
-- Default deploy uses `BASE_PATH=/98construction-site/` (GitHub project Pages).
-- Custom domain at apex: `BASE_PATH=/ npm run deploy`
-- Local preview stays `base: '/'` via plain `npm run build` / `npm run dev`.
+- Vite and deploy use `base: '/'` (custom domain / site root).
+- Local preview: `npm run build` / `npm run dev`.
+- If hosting under a subpath only (e.g. `*.github.io/98construction-site/`), set `BASE_PATH=/98construction-site/` when deploying.
 
 ## First-time Pages setup (once)
 

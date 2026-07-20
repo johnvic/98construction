@@ -31,7 +31,6 @@ defineEmits<{
         <span class="text-xs text-brand-gray">{{ project.year }}</span>
       </div>
       <h3 class="text-display mt-3 text-lg text-brand-white">{{ project.title }}</h3>
-      <p class="mt-1 text-sm text-brand-gray">{{ project.location }}</p>
     </div>
   </button>
 </template>

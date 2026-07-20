@@ -14,7 +14,7 @@ defineProps<{
   <Dialog
     v-model:open="open"
     :title="project?.title"
-    :description="project ? `${project.location} · ${project.year}` : undefined"
+    :description="project?.year"
   >
     <div v-if="project" class="grid gap-5 md:grid-cols-2">
       <img

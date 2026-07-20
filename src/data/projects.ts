@@ -7,7 +7,6 @@ export type ProjectCategory =
 export interface Project {
   id: string
   title: string
-  location: string
   year: string
   category: ProjectCategory
   description: string
@@ -16,13 +15,12 @@ export interface Project {
 
 /**
  * Project metadata derived from brochure photography.
- * Titles/locations/years are realistic placeholders pending client confirmation.
+ * Titles/years are placeholders pending client confirmation.
  */
 export const projects: Project[] = [
   {
     id: 'hillside-resort',
     title: 'Hillside Estate with Pool',
-    location: 'Cavite',
     year: '2024',
     category: 'Residential',
     description:
@@ -30,19 +28,8 @@ export const projects: Project[] = [
     image: '/images/projects/hillside-resort.jpg',
   },
   {
-    id: 'hillside-estate',
-    title: 'Aerial Hillside Compound',
-    location: 'Batangas',
-    year: '2023',
-    category: 'Residential',
-    description:
-      'Elevated compound nestled in forested hills, featuring pool amenities and bold architectural accents.',
-    image: '/images/projects/hillside-estate.jpg',
-  },
-  {
     id: 'interior-feature-wall',
     title: 'Interior Feature Renovation',
-    location: 'Metro Manila',
     year: '2024',
     category: 'Renovation',
     description:
@@ -52,7 +39,6 @@ export const projects: Project[] = [
   {
     id: 'scaffolded-build',
     title: 'Two-Story Frame Build',
-    location: 'Laguna',
     year: '2025',
     category: 'In Progress',
     description:
@@ -62,7 +48,6 @@ export const projects: Project[] = [
   {
     id: 'concrete-corner',
     title: 'Modern Concrete Facade',
-    location: 'Quezon City',
     year: '2023',
     category: 'Residential',
     description:
@@ -72,7 +57,6 @@ export const projects: Project[] = [
   {
     id: 'beige-residence',
     title: 'Beige Dual-Tone Residence',
-    location: 'Antipolo',
     year: '2022',
     category: 'Residential',
     description:
@@ -82,7 +66,6 @@ export const projects: Project[] = [
   {
     id: 'pink-structure',
     title: 'Structural Accent Pavilion',
-    location: 'Tagaytay',
     year: '2023',
     category: 'Commercial',
     description:
@@ -92,7 +75,6 @@ export const projects: Project[] = [
   {
     id: 'blue-hillside-home',
     title: 'Blue Hillside Cottage',
-    location: 'Rizal',
     year: '2021',
     category: 'Residential',
     description:
@@ -102,7 +84,6 @@ export const projects: Project[] = [
   {
     id: 'peach-balcony-home',
     title: 'Peach Balcony Residence',
-    location: 'Bulacan',
     year: '2022',
     category: 'Residential',
     description:
@@ -112,7 +93,6 @@ export const projects: Project[] = [
   {
     id: 'yellow-modern',
     title: 'Yellow Modern Build',
-    location: 'Pampanga',
     year: '2024',
     category: 'Residential',
     description:
@@ -122,7 +102,6 @@ export const projects: Project[] = [
   {
     id: 'cream-two-story',
     title: 'Cream Contemporary Home',
-    location: 'Metro Manila',
     year: '2023',
     category: 'Residential',
     description:
@@ -132,7 +111,6 @@ export const projects: Project[] = [
   {
     id: 'red-corner-facade',
     title: 'Corner Red Facade',
-    location: 'Makati',
     year: '2024',
     category: 'Commercial',
     description:
@@ -142,7 +120,6 @@ export const projects: Project[] = [
   {
     id: 'hardware-warehouse',
     title: 'Hardware Warehouse Bay',
-    location: 'Metro Manila',
     year: '2022',
     category: 'Commercial',
     description:
@@ -152,7 +129,6 @@ export const projects: Project[] = [
   {
     id: 'mustard-louver-building',
     title: 'Mustard Louver Building',
-    location: 'Pasig',
     year: '2023',
     category: 'Commercial',
     description:

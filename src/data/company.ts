@@ -55,11 +55,11 @@ export const company = {
     email: 'hello@98construction.com',
     emailHref: 'mailto:hello@98construction.com',
     address: 'Purok 7 Santa Filomena, Alegria, Cebu 6030',
-    showSocial: false,
+    showSocial: true,
     social: {
-      facebook: 'https://facebook.com/98construction',
-      instagram: 'https://instagram.com/98construction',
-      linkedin: 'https://linkedin.com/company/98construction',
+      facebook: 'https://www.facebook.com/98construction',
+      instagram: '',
+      linkedin: '',
     },
   },
   nav: [

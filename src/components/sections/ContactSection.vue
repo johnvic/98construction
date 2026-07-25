@@ -67,6 +67,7 @@ const c = company.contact
 
       <div v-if="c.showSocial" class="mt-10 flex flex-wrap gap-3">
         <a
+          v-if="c.social.facebook"
           :href="c.social.facebook"
           target="_blank"
           rel="noopener noreferrer"
@@ -76,6 +77,7 @@ const c = company.contact
           <Facebook class="size-5" />
         </a>
         <a
+          v-if="c.social.instagram"
           :href="c.social.instagram"
           target="_blank"
           rel="noopener noreferrer"
@@ -85,6 +87,7 @@ const c = company.contact
           <Instagram class="size-5" />
         </a>
         <a
+          v-if="c.social.linkedin"
           :href="c.social.linkedin"
           target="_blank"
           rel="noopener noreferrer"

@@ -14,7 +14,7 @@ const { reduced } = usePrefersReducedMotion()
     <div class="absolute inset-0">
       <img
         src="/images/hero.jpg"
-        alt="Completed hillside construction project by 98 Construction"
+        alt="Completed hillside construction project by 9/8 Construction"
         class="h-full w-full object-cover"
         fetchpriority="high"
       />

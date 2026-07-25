@@ -33,12 +33,12 @@ function onNav(href: string) {
       <a
         href="#top"
         class="flex items-center"
-        aria-label="98 Construction home"
+        aria-label="9/8 Construction home"
         @click.prevent="onNav('#top')"
       >
         <img
           src="/logo-white.png"
-          alt="98 Construction"
+          alt="9/8 Construction"
           class="h-10 w-auto max-h-12 object-contain drop-shadow-md md:h-12 md:max-h-14"
           width="180"
           height="70"
@@ -70,7 +70,7 @@ function onNav(href: string) {
       </button>
     </div>
 
-    <Sheet v-model:open="mobileOpen" title="98 Construction" side="right">
+    <Sheet v-model:open="mobileOpen" title="9/8 Construction" side="right">
       <div class="mb-6">
         <img
           src="/logo-white.png"

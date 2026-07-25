@@ -26,7 +26,7 @@ const { reduced } = usePrefersReducedMotion()
       <div class="relative overflow-hidden rounded-lg border border-white/10">
         <img
           src="/images/about-team.jpg"
-          alt="98 Construction team"
+          alt="9/8 Construction team"
           class="aspect-[16/10] w-full object-cover"
           loading="lazy"
         />

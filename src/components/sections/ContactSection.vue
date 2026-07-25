@@ -65,7 +65,7 @@ const c = company.contact
         </a>
       </div>
 
-      <div class="mt-10 flex flex-wrap gap-3">
+      <div v-if="c.showSocial" class="mt-10 flex flex-wrap gap-3">
         <a
           :href="c.social.facebook"
           target="_blank"

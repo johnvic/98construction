@@ -14,7 +14,7 @@ const { scrollToHash } = useSmoothScroll()
         <div class="max-w-sm">
           <img
             src="/logo-white.png"
-            alt="98 Construction"
+            alt="9/8 Construction"
             class="h-12 w-auto object-contain"
             width="180"
             height="70"
